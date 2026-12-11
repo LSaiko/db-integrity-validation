@@ -1,5 +1,9 @@
 # db-integrity-validation
 
+[![tests](https://github.com/LSaiko/db-integrity-validation/actions/workflows/tests.yml/badge.svg)](https://github.com/LSaiko/db-integrity-validation/actions/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/github/license/LSaiko/db-integrity-validation)](LICENSE)
+![Python 3.12](https://img.shields.io/badge/python-3.12-blue)
+
 Tests that drive a booking API through its normal write path (create, update,
 delete) and then verify the outcome directly in the Postgres database, plus a
 few structural checks on the stored data itself.
@@ -111,3 +115,14 @@ The Flask service in `server/` is a stand-in for the real booking service. The
 public restful-booker demo site exposes the same API shape, but its database
 is not reachable, so there is nothing to verify against. The local API and
 Postgres reproduce the relevant behaviour so the tests can check both sides.
+
+## Documentation
+
+- [overview_architecture.md](overview_architecture.md): high / medium / low level overview (purpose and CI flow, module map and fixture flow, file-level notes)
+- [CLAUDE.md](CLAUDE.md): commands, layout and conventions for AI assistants and contributors
+- [Changelog.md](Changelog.md): notable changes
+- [to_do.md](to_do.md): backlog and history
+
+## License
+
+MIT, see [LICENSE](LICENSE).
